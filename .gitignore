@@ -1,2 +1,5 @@
 # Design reference catalog — not part of the site
 templates/
+# Cloudflare build tooling
+.wrangler/
+node_modules/

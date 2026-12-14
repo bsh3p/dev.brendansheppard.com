@@ -1,0 +1,11 @@
+# Files in the repo that must not be published on the website
+.git
+.gitignore
+.assetsignore
+wrangler.jsonc
+CLAUDE.md
+README.md
+CNAME
+templates/
+node_modules/
+.wrangler/

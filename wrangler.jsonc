@@ -1,0 +1,16 @@
+// Cloudflare Workers static-site config (deployed by Workers Builds on push).
+// The site has no build step: every file in this folder is served as-is,
+// except what .assetsignore lists.
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "dev-brendansheppard",
+  "compatibility_date": "2026-12-14",
+  "assets": {
+    "directory": ".",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  },
+  // Turn off the public *.workers.dev address; the site is reached on its own domain.
+  "workers_dev": false,
+  "preview_urls": false
+}
