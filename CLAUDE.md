@@ -1,5 +1,7 @@
 # BrendanSheppard.com — Site Workflow
 
+All site changes must follow the Brendan Sheppard Design System: https://claude.ai/artifact/Du6W9K8E8RtcfUqBS2uDdC
+
 ## Repos
 
 | Site | Repo | Branch | Local Path |
